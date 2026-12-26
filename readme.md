@@ -5,6 +5,8 @@ ManuFerHi.
 
 For purchase here -> https://manuferhi.com/
 
+Windows app to create and update SD cards (third-party) -> https://github.com/vencam/SiDi-CardKit
+
 |    Computer cores    | SiDi | SiDi128 |
 | -------------------- | ---- | ------- |
 | Amiga / Minimig      |X|X|
